@@ -4,5 +4,7 @@
 * [框架安装](https://github.com/yoyofx/yoyogo/wiki)
 * [简单例子](https://github.com/yoyofx/yoyogo/wiki/Simple-begining)
 * [高级例子](https://github.com/yoyofx/yoyogo/wiki/Advanced-Example)
+## 中间件
+
 ## MVC模式
-* [ActionFilter](https://github.com/yoyofx/yoyogo/wiki/ActionFilter)
+* [过滤器](https://github.com/yoyofx/yoyogo/wiki/ActionFilter)
