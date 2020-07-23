@@ -1,3 +1,4 @@
+[![yoyofx's github stats](https://github-readme-stats.vercel.app/api?username=yoyofx&show_icons=true)](https://github.com/yoyofx/github-readme-stats)
 
 # 特色
 - 漂亮又快速的路由器
