@@ -5,6 +5,7 @@
 * [简单例子](https://github.com/yoyofx/yoyogo/wiki/Simple-begining)
 * [高级例子](https://github.com/yoyofx/yoyogo/wiki/Advanced-Example)
 ## 中间件
-
+* [自定义中间件](https://github.com/yoyofx/yoyogo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%AD%E9%97%B4%E4%BB%B6)
 ## MVC模式
+* [控制器](https://github.com/yoyofx/yoyogo/wiki/Mvc-Controller)
 * [过滤器](https://github.com/yoyofx/yoyogo/wiki/ActionFilter)
