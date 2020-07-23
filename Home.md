@@ -44,5 +44,5 @@ func main() {
     }).Build().Run()       //默认端口号 :8080
 }
 ```
-![](Resources/yoyorun.jpg)
+![](https://github.com/yoyofx/yoyogo/blob/master/Resources/yoyorun.jpg?raw=true)
 
