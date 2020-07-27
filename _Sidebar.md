@@ -9,3 +9,5 @@
 ## MVC模式
 * [控制器](https://github.com/yoyofx/yoyogo/wiki/Mvc-Controller)
 * [过滤器](https://github.com/yoyofx/yoyogo/wiki/ActionFilter)
+## Endpoint
+* [健康检查](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-%E5%81%A5%E5%BA%B7%E6%A3%80%E6%9F%A5)
