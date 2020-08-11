@@ -12,3 +12,4 @@
 ## Endpoint
 * [健康检查](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-%E5%81%A5%E5%BA%B7%E6%A3%80%E6%9F%A5)
 * [依赖检查](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-%E4%BE%9D%E8%B5%96%E6%A3%80%E6%9F%A5)
+* [Prometheus](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-Prometheus%E9%9B%86%E6%88%90)
