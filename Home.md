@@ -44,5 +44,5 @@ func main() {
     }).Build().Run()       //默认端口号 :8080
 }
 ```
-![](![](https://mnur-prod-public.oss-cn-beijing.aliyuncs.com/0/tech/20200817181043.png))
+![](https://mnur-prod-public.oss-cn-beijing.aliyuncs.com/0/tech/20200817181043.png)
 
