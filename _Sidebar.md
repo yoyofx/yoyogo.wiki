@@ -16,4 +16,6 @@
 * [性能分析](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-pprof)
 ## 程序配置
 * [配置文件](https://github.com/yoyofx/yoyogo/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+## 日志
+* [日志](https://github.com/yoyofx/yoyogo/wiki/%E6%97%A5%E5%BF%97)
 
