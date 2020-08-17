@@ -14,3 +14,6 @@
 * [依赖检查](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-%E4%BE%9D%E8%B5%96%E6%A3%80%E6%9F%A5)
 * [Prometheus](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-Prometheus%E9%9B%86%E6%88%90)
 * [性能分析](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-pprof)
+## 程序配置
+* [配置文件](https://github.com/yoyofx/yoyogo/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+
