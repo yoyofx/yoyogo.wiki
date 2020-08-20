@@ -1,4 +1,4 @@
-## 对象依赖检查终结点
+## JWT token 创建终结点
 使用**Endpoints.UseJwt** 可以为应用程序创建验证凭证Token.
 
 ## 实例
