@@ -9,6 +9,7 @@
 * [自定义中间件](https://github.com/yoyofx/yoyogo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%AD%E9%97%B4%E4%BB%B6)
 * [静态资源绑定](https://github.com/yoyofx/yoyogo/wiki/%E9%9D%99%E6%80%81%E8%B5%84%E6%BA%90%E7%BB%91%E5%AE%9A)
 * [JWT验证中间件](https://github.com/yoyofx/yoyogo/wiki/JWT%E9%AA%8C%E8%AF%81%E4%B8%AD%E9%97%B4%E4%BB%B6)
+* [RequestID中间件](https://github.com/yoyofx/yoyogo/wiki/RequestID%E4%B8%AD%E9%97%B4%E4%BB%B6)
 
 ## MVC模式
 * [控制器](https://github.com/yoyofx/yoyogo/wiki/Mvc-Controller)
