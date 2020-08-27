@@ -3,8 +3,9 @@
 YoyoGo.NewWebHostBuilder().
 	UseConfiguration(configuration).
 	ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
-		serviceCollection.AddTransientByImplements(models.NewUserAction, new(models.IUserAction))
+
 		ServerDiscovery.UseNacos(serviceCollection)
+
         }).Build().Run()
 ```
 ### Nacos配置：
