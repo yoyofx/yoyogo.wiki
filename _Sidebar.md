@@ -28,3 +28,5 @@
 ## 日志
 * [日志](https://github.com/yoyofx/yoyogo/wiki/%E6%97%A5%E5%BF%97)
 
+## 工具
+* [邮件](https://github.com/yoyofx/yoyogo/wiki/email)
