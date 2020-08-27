@@ -1,11 +1,11 @@
 ## 服务发现
 ```golang
-    YoyoGo.NewWebHostBuilder().
+YoyoGo.NewWebHostBuilder().
 	UseConfiguration(configuration).
 	ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
 		serviceCollection.AddTransientByImplements(models.NewUserAction, new(models.IUserAction))
 		ServerDiscovery.UseNacos(serviceCollection)
-	}).Build().Run()
+        }).Build().Run()
 ```
 ### Nacos配置：
 ```yaml
