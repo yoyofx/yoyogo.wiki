@@ -18,10 +18,14 @@
 * [RequestID中间件](https://github.com/yoyofx/yoyogo/wiki/RequestID%E4%B8%AD%E9%97%B4%E4%BB%B6)
 * [跨域CORS中间件](https://github.com/yoyofx/yoyogo/wiki/%E8%B7%A8%E5%9F%9F%E4%B8%AD%E9%97%B4%E4%BB%B6)
 
-## MVC模式
+## Web
+* [上下文路径](https://github.com/yoyofx/yoyogo/wiki/Server-path)
+### MVC模式
 * [控制器](https://github.com/yoyofx/yoyogo/wiki/Mvc-Controller)
 * [过滤器](https://github.com/yoyofx/yoyogo/wiki/ActionFilter)
 * [视图引擎](https://github.com/yoyofx/yoyogo/wiki/View%E8%A7%86%E5%9B%BE)
+
+
 
 ## Endpoint
 * [健康检查-Health](https://github.com/yoyofx/yoyogo/wiki/Endpoint:-%E5%81%A5%E5%BA%B7%E6%A3%80%E6%9F%A5)
