@@ -9,7 +9,8 @@
 ## 微服务
 ### 服务发现
 * [Nacos](https://github.com/yoyofx/yoyogo/wiki/ms-service-discovery)
-
+* [Consul](https://github.com/yoyofx/yoyogo/wiki/naming_consul)
+* [Eureka](https://github.com/yoyofx/yoyogo/wiki/naming_eureka)
 
 ## 中间件
 * [自定义中间件](https://github.com/yoyofx/yoyogo/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%B8%AD%E9%97%B4%E4%BB%B6)
