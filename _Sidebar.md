@@ -31,6 +31,7 @@
 * [创建Token-jwt](https://github.com/yoyofx/yoyogo/wiki/JWT-Endpoint)
 
 ## 程序配置
+* [启动参数与环境变量](https://github.com/yoyofx/yoyogo/wiki/%E5%90%AF%E5%8A%A8%E5%8F%82%E6%95%B0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%8F%98%E9%87%8F)
 * [配置文件](https://github.com/yoyofx/yoyogo/wiki/%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 ## 日志
 * [日志](https://github.com/yoyofx/yoyogo/wiki/%E6%97%A5%E5%BF%97)
