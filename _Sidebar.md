@@ -4,7 +4,7 @@
 * [框架安装](https://github.com/yoyofx/yoyogo/wiki)
 * [简单例子](https://github.com/yoyofx/yoyogo/wiki/Simple-begining)
 * [高级例子](https://github.com/yoyofx/yoyogo/wiki/Advanced-Example)
-* [命令行](https://github.com/yoyofx/yoyogo/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C)
+* [配置环境](https://github.com/yoyofx/yoyogo/wiki/%E5%91%BD%E4%BB%A4%E8%A1%8C)
 
 ## 微服务
 ### 服务发现
