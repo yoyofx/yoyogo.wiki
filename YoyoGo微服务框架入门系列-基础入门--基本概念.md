@@ -73,3 +73,4 @@ func main() {
 
 ## 总结
 至此我们介绍了YoyoGo微服务框架的基本概念： 一个Web服务是由 WebHostBuilder -> WebApplicationBuilder -> HttpServer -> WebHost 组成。
+![](https://mnur-prod-public.oss-cn-beijing.aliyuncs.com/0/tech/HostBuilder时序图.png)
