@@ -135,27 +135,39 @@ package main
 import ...
 
 func main() {
-	webHost := CreateCustomWebHostBuilder().Build()
+	webHost := CreateCustomBuilder().Build()
 	webHost.Run()
 }
 
 // 自定义HostBuilder并支持 MVC 和 自动参数绑定功能，简单情况也可以直接使用CreateDefaultBuilder 。
+
+//* Create the builder of Web host
 func CreateCustomBuilder() *Abstractions.HostBuilder {
-    return YoyoGo.NewWebHostBuilder().
-        SetEnvironment(Context.Prod).
-        UseFastHttp().
-        //UseServer(YoyoGo.DefaultHttps(":8080", "./Certificate/server.pem", "./Certificate/server.key")).
-        Configure(func(app *YoyoGo.WebApplicationBuilder) {
-            app.UseStatic("Static")
-            app.UseEndpoints(registerEndpointRouterConfig)
-            app.UseMvc(func(builder *Mvc.ControllerBuilder) {
-                builder.AddController(contollers.NewUserController)
-            })
-        }).
-        ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
-            serviceCollection.AddTransientByImplements(models.NewUserAction, new(models.IUserAction))
-        }).
-        OnApplicationLifeEvent(getApplicationLifeEvent)
+	configuration := Abstractions.NewConfigurationBuilder().
+		AddEnvironment().
+		AddYamlFile("config").Build()
+
+	return YoyoGo.NewWebHostBuilder().
+		UseConfiguration(configuration).
+		Configure(func(app *YoyoGo.WebApplicationBuilder) {
+			app.UseMiddleware(Middleware.NewCORS())
+			//app.UseMiddleware(Middleware.NewRequestTracker())
+			app.UseStaticAssets()
+			app.UseEndpoints(registerEndpointRouterConfig)
+			app.UseMvc(func(builder *Mvc.ControllerBuilder) {
+				//builder.AddViews(&View.Option{Path: "./Static/templates"})
+				builder.AddViewsByConfig()
+				builder.AddController(contollers.NewUserController)
+				builder.AddFilter("/v1/user/info", &contollers.TestActionFilter{})
+			})
+		}).
+		ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
+			serviceCollection.AddTransientByImplements(models.NewUserAction, new(models.IUserAction))
+			// Eureka.UseServiceDiscovery(serviceCollection)
+			//Consul.UseServiceDiscovery(serviceCollection)
+			Nacos.UseServiceDiscovery(serviceCollection)
+		}).
+		OnApplicationLifeEvent(getApplicationLifeEvent)
 }
 
 //region endpoint 路由绑定函数
@@ -183,14 +195,14 @@ func registerEndpoints(router Router.IRouterBuilder) {
 		router.GET("/info", func (ctx *Context.HttpContext) {
 	        ctx.JSON(200, Std.M{"info": "ok"})
         })
-	})
+    })
     
     // GET 请求: HttpContext.RequiredServices获取IOC对象
 	router.GET("/ioc", func (ctx *Context.HttpContext) {
         var userAction models.IUserAction
         _ = ctx.RequiredServices.GetService(&userAction)
         ctx.JSON(200, Std.M{"info": "ok " + userAction.Login("zhang")})
-    })
+      })
 }
 
 //endregion
@@ -206,7 +218,7 @@ type UserInfo struct {
 
 // 定义Controller
 type UserController struct {
-	*Controller.ApiController
+	*Mvc.ApiController
 	userAction models.IUserAction    // IOC 对象参数
 }
 
@@ -217,14 +229,14 @@ func NewUserController(userAction models.IUserAction) *UserController {
 
 // 请求对象的参数化绑定
 type RegiserRequest struct {
-	Controller.RequestParam
+	Mvc.RequestParam
 	UserName string `param:"username"`
 	Password string `param:"password"`
 }
 
 // Register函数自动绑定参数
 func (this *UserController) Register(ctx *Context.HttpContext, request *RegiserRequest) ActionResult.IActionResult {
-	result := Controller.ApiResult{Success: true, Message: "ok", Data: request}
+	result := Mvc.ApiResult{Success: true, Message: "ok", Data: request}
 	return ActionResult.Json{Data: result}
 }
 
