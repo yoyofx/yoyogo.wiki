@@ -91,11 +91,9 @@ func main() {
 * [X] Logger
 * [X] StaticFile
 * [X] Router Middleware
-* [ ] Session
-* [ ] CORS
-* [ ] GZip	
+* [X] JWT
+* [X] CORS	
 * [X] Binding
-* [ ] Binding Valateion
 
 
 
@@ -104,29 +102,29 @@ func main() {
 * [x] 路由解析树与表达式支持
 * [x] RouteData路由数据 (/api/:version/) 与 Binding的集成 
 * [x] 路由组功能
-* [ ] MVC默认模板功能
-* [ ] 路由过滤器 Filter
+* [X] MVC默认模板功能
+* [X] 路由过滤器 Filter
 
 ## MVC
 * [x] 路由请求触发Controller&Action
 * [X] Action方法参数绑定
-* [ ] 内部对象的DI化
-* [ ] 关键对象的参数传递
+* [X] 内部对象的DI化
+* [X] 关键对象的参数传递
 
 ## Dependency injection
 * [X] 抽象集成第三方DI框架
 * [X] MVC模式集成
-* [ ] 框架级的DI支持功能
+* [X] 框架级的DI支持功能
 
 ## 扩展
-* [ ] 配置
+* [X] 配置
 * [ ] WebSocket
-* [ ] JWT 
+* [X] JWT 
 * [ ] swagger
 * [ ] GRpc
-* [ ] OAuth2	 
-* [ ] Prometheus 
-* [ ] 安全
+* [X] OAuth2	 
+* [X] Prometheus 
+* [X] 安全
 
 
 # 进阶范例
