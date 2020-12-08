@@ -8,9 +8,9 @@ package main
 import ...
 
 func main() {
-    webHost := YoyoGo.CreateDefaultBuilder(func(router Router.IRouterBuilder) {
-        router.GET("/info",func (ctx *Context.HttpContext) {
-            ctx.JSON(200, Context.M{"info": "ok"})
+    webHost := WebApplication.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
+        rb.GET("/info",func (ctx *context.HttpContext) {
+            ctx.JSON(200, context.M{"info": "ok"})
         })
     }).Build().Run()       //default port :8080
 }
