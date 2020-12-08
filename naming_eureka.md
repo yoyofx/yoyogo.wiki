@@ -1,11 +1,10 @@
 ## 服务发现
 ```golang
-YoyoGo.NewWebHostBuilder().
+    app.NewWebHostBuilder().
 	UseConfiguration(configuration).
-	ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
+	ConfigureServices(func(serviceCollection *dependencyinjection.ServiceCollection) {
                 // 依赖注入 Eureka 服务发现组件
-		Eureka.UseServiceDiscovery(serviceCollection)
-
+		eureka.UseServiceDiscovery(serviceCollection)
         }).Build().Run()
 ```
 ### eureka配置：
@@ -24,14 +23,14 @@ server_discovery:
 ```golang
 type UserController struct {
 	Mvc.ApiController
-	discoveryClient ServerDiscovery.IServerDiscovery
+	discoveryClient serverdiscovery.IServerDiscovery
 }
 
-func NewUserController(sd ServerDiscovery.IServerDiscovery) *UserController {
+func NewUserController(sd serverdiscovery.IServerDiscovery) *UserController {
 	return &UserController{ discoveryClient: sd}
 }
 
-func (controller UserController) GetSD() Mvc.ApiResult {
+func (controller UserController) GetSD() mvc.ApiResult {
 	serviceList := controller.discoveryClient.GetAllInstances("demo_dev")
 	return controller.OK(serviceList)
 }
