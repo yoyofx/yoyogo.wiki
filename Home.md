@@ -37,9 +37,9 @@ package main
 import ...
 
 func main() {
-    YoyoGo.CreateDefaultBuilder(func(router Router.IRouterBuilder) {
-        router.GET("/info",func (ctx *Context.HttpContext) {    // 支持Group方式
-            ctx.JSON(200, Context.M{"info": "ok"})
+    WebApplication.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
+         rb.GET("/info",func (ctx *context.HttpContext) {    // 支持Group方式
+            ctx.JSON(200, context.M{"info": "ok"})
         })
     }).Build().Run()       //默认端口号 :8080
 }
