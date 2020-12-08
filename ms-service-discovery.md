@@ -1,10 +1,10 @@
 ## 服务发现
 ```golang
-YoyoGo.NewWebHostBuilder().
+    app.NewWebHostBuilder().
 	UseConfiguration(configuration).
-	ConfigureServices(func(serviceCollection *DependencyInjection.ServiceCollection) {
+	ConfigureServices(func(serviceCollection *dependencyinjection.ServiceCollection) {
                 // 依赖注入 Nacos 服务发现组件
-		ServerDiscovery.UseNacos(serviceCollection)
+		serverdiscovery.UseNacos(serviceCollection)
 
         }).Build().Run()
 ```
@@ -27,15 +27,15 @@ server_discovery:
 新建一个Controller，并在GetSD函数中获取demo_dev服务的所有实例
 ```golang
 type UserController struct {
-	Mvc.ApiController
-	discoveryClient ServerDiscovery.IServerDiscovery
+	mvc.ApiController
+	discoveryClient serverdiscovery.IServerDiscovery
 }
 
-func NewUserController(sd ServerDiscovery.IServerDiscovery) *UserController {
+func NewUserController(sd serverdiscovery.IServerDiscovery) *UserController {
 	return &UserController{ discoveryClient: sd}
 }
 
-func (controller UserController) GetSD() Mvc.ApiResult {
+func (controller UserController) GetSD() mvc.ApiResult {
 	serviceList := controller.discoveryClient.GetAllInstances("demo_dev")
 	return controller.OK(serviceList)
 }
