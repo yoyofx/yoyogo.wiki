@@ -1,6 +1,9 @@
 ```golang
 package main
-import ...
+import (
+	WebApplication "github.com/yoyofx/yoyogo/web"
+        ......
+)
 
 func main() {
 	webHost := CreateCustomBuilder().Build()
