@@ -5,7 +5,10 @@ go get github.com/yoyofx/yoyogo
 ## 简单的开始
 ```golang 
 package main
-import ...
+import (
+    WebApplication "github.com/yoyofx/yoyogo/web"
+    ......
+)
 
 func main() {
     webHost := WebApplication.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
