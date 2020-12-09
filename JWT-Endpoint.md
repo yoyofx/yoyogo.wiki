@@ -4,8 +4,8 @@
 ## 实例
 ```golang
 func main() {
-	YoyoGo.CreateDefaultBuilder(func (router Router.IRouterBuilder) {
-	         Endpoints.UseJwt(router)
+	YoyoGo.CreateDefaultBuilder(func (rb router.IRouterBuilder) {
+	         endpoints.UseJwt(rb)
         }.Build().Run()
 }
 ```
