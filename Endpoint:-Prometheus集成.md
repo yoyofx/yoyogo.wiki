@@ -6,17 +6,17 @@
 想要程序能够被监控，就必须要将程序运行中的各项目指标暴露出来，提供给**Promtheus**进行信息采集，当然**Prometheus**也提供push的方式，本例中将使用拉的方式。我们可以使用**Prometheus**提供的**golang**客户端暴露自身的运行时信息。代码例子如下:
 ```golang 
 import (
-	"github.com/yoyofx/yoyogo/WebFramework"
-	"github.com/yoyofx/yoyogo/WebFramework/Context"
-	"github.com/yoyofx/yoyogo/WebFramework/Endpoints"
+	YoyoGo "github.com/yoyofx/yoyogo/web"
+	"github.com/yoyofx/yoyogo/web/context"
+	"github.com/yoyofx/yoyogo/web/endpoints"
 )
 
 func main(){
-	YoyoGo.CreateDefaultBuilder(func(router Router.IRouterBuilder) {
-		Endpoints.UsePrometheus(router)
+	YoyoGo.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
+		Endpoints.UsePrometheus(rb)
 
-		router.GET("/info", func (ctx *Context.HttpContext) {
-			ctx.JSON(200, Context.M{"info": "ok"})
+		rb.GET("/info", func (ctx *context.HttpContext) {
+			ctx.JSON(200, context.M{"info": "ok"})
 		})
 	}).Build().Run()
 }
