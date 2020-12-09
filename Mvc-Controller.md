@@ -23,9 +23,12 @@ import (
 )
 
 func main() {
+    configuration := abstractions.NewConfigurationBuilder().
+		AddEnvironment().
+		AddYamlFile("config").Build()
+		
     yoyogo.NewWebHostBuilder().
-           SetEnvironment(Context.Prod).
-           UseFastHttp().
+           UseConfiguration(configuration).
            Configure(func(app *yoyogo.WebApplicationBuilder) {
                app.UseMvc(func(builder *mvc.ControllerBuilder) {
                    builder.AddController(contollers.NewUserController)
