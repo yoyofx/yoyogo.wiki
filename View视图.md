@@ -1,9 +1,9 @@
 ## 视图配置
 ```golang
 //...
-.Configure(func(app *YoyoGo.WebApplicationBuilder) {
-        app.UseMvc(func(builder *Mvc.ControllerBuilder) {
-                 builder.AddViews(Mvc.ViewOption{Pattern: "Static/templates/**"})
+.Configure(func(app *yoyogo.WebApplicationBuilder) {
+        app.UseMvc(func(builder *mvc.ControllerBuilder) {
+                 builder.AddViews(mvc.ViewOption{Pattern: "Static/templates/**"})
         }
 }
 ```
@@ -15,7 +15,7 @@
 
 ## 控制器
 ```golang
-func (controller UserController) GetHtmlHello() ActionResult.IActionResult {
+func (controller UserController) GetHtmlHello() actionresult.IActionResult {
 	return controller.View("hello.tmpl", map[string]interface{}{
 		"name": "hello world!",
 	})
