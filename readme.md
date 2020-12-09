@@ -46,7 +46,10 @@ go mod vendor       // 将依赖包拷贝到项目目录中去
 # 简单的例子
 ```golang
 package main
-import ...
+import (
+   	WebApplication "github.com/yoyofx/yoyogo/web"
+        ......
+)
 
 func main() {
 	WebApplication.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
