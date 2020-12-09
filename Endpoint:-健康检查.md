@@ -5,10 +5,9 @@
 ## 实例
 ```golang
 func main() {
-	webHost := YoyoGo.CreateDefaultBuilder(func (router router.IRouterBuilder) {
-	                endpoints.UseHealth(router)
-        }
-	webHost.Run()
+    YoyoGo.CreateDefaultBuilder(func(rb router.IRouterBuilder) {
+        endpoints.UseHealth(rb)
+    }).Build().Run()       //默认端口号 :8080	
 }
 ```
 ## 访问地址  
