@@ -6,7 +6,7 @@
 - 微服务框架抽象了分层，在一个框架体系兼容各种server实现，如 rest,grpc等
 - 受到许多出色的 Go Web 框架的启发，server可替换，目前实现了 fasthttp 和 net.http
 
-[![](Resources/dingdingQR.jpg)](https://sourcerer.io/yoyofx)
+[![](resources/dingdingQR.jpg)](https://sourcerer.io/yoyofx)
 
 # 框架安装
 ```bash
