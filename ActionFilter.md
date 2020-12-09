@@ -2,8 +2,12 @@
 ActionFilter只应用于MVC模式，使用UseMvc开启Mvc中间件；在ControllerBuilder中创建Filter. 支持正则表达式与统配符*.
 ```golang
 func CreateCustomBuilder() *abstractions.HostBuilder {
+        configuration := abstractions.NewConfigurationBuilder().
+		AddEnvironment().
+		AddYamlFile("config").Build()
+
 	return yoyogo.NewWebHostBuilder().
-		UseFastHttp().
+		UseConfiguration(configuration)
 		Configure(func(app *yoyogo.WebApplicationBuilder) {
 			app.UseMvc(func(builder *mvc.ControllerBuilder) {
 				builder.AddController(contollers.NewUserController)
