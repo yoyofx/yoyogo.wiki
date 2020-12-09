@@ -5,8 +5,8 @@
 ## 实例
 ```golang
 func main() {
-	webHost := YoyoGo.CreateDefaultBuilder(func (router Router.IRouterBuilder) {
-	                Endpoints.UseHealth(router)
+	webHost := YoyoGo.CreateDefaultBuilder(func (router router.IRouterBuilder) {
+	                endpoints.UseHealth(router)
         }
 	webHost.Run()
 }
