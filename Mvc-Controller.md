@@ -1,7 +1,7 @@
 # Controller定义
 ```golang 
 type UserController struct {
-	Mvc.ApiController
+	mvc.ApiController
 	userAction models.IUserAction
 }
 
@@ -9,7 +9,7 @@ func NewUserController(userAction models.IUserAction) *UserController {
 	return &UserController{userAction: userAction}
 }
 
-func (controller UserController) GetInfo() Mvc.ApiResult {
+func (controller UserController) GetInfo() mvc.ApiResult {
 	return controller.OK(controller.userAction.Login("zhang"))
 }
 
@@ -17,14 +17,17 @@ func (controller UserController) GetInfo() Mvc.ApiResult {
 # Main.go
 ```golang
 package main
-import ...
+import (
+	yoyogo "github.com/yoyofx/yoyogo/web"
+        ......
+)
 
 func main() {
-    YoyoGo.NewWebHostBuilder().
+    yoyogo.NewWebHostBuilder().
            SetEnvironment(Context.Prod).
            UseFastHttp().
-           Configure(func(app *YoyoGo.WebApplicationBuilder) {
-               app.UseMvc(func(builder *Mvc.ControllerBuilder) {
+           Configure(func(app *yoyogo.WebApplicationBuilder) {
+               app.UseMvc(func(builder *mvc.ControllerBuilder) {
                    builder.AddController(contollers.NewUserController)
                })
           }).Build().Run()
